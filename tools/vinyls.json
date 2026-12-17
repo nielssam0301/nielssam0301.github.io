@@ -1,0 +1,70 @@
+[
+  {
+    "nr": 1,
+    "name": "Café con Amor",
+    "yt": "PLJTIJtl7FYrk",
+    "farbe": "#e8a33d",
+    "seiten": [
+      {
+        "name": "Café con Amor",
+        "yt": "PLJTIJtl7FYrk",
+        "raw": "01"
+      },
+      {
+        "name": "Bajo las Estrellas",
+        "yt": "PLFk54rhyqx9s",
+        "raw": "01b",
+        "farbe": "#f08a6c"
+      }
+    ]
+  },
+  {
+    "nr": 2,
+    "name": "Soul / Disco / Funk",
+    "yt": "PLeZAp1y_pqv8",
+    "farbe": "#e0607e"
+  },
+  {
+    "nr": 3,
+    "name": "RnB",
+    "yt": "PLXwQ66x7o3lM",
+    "farbe": "#b78be0"
+  },
+  {
+    "nr": 4,
+    "name": "Vibey Rap",
+    "yt": "PLZaNYJLc3xDk",
+    "farbe": "#7aa7ff"
+  },
+  {
+    "nr": 5,
+    "name": "Laut / Rockig / Indie",
+    "yt": "PLPxueNebmzgs",
+    "farbe": "#e5533c"
+  },
+  {
+    "nr": 6,
+    "name": "House / Electro",
+    "yt": "PLc--xPPeXnSM",
+    "farbe": "#38d1c4"
+  },
+  {
+    "nr": 7,
+    "name": "Reggae",
+    "yt": "PLBPCPHqCmuYI",
+    "farbe": "#6cc26a"
+  },
+  {
+    "nr": 8,
+    "name": "$uicideboy$ & Underground",
+    "yt": "PLJRvFrfy-NYk",
+    "farbe": "#c9c9c9"
+  },
+  {
+    "nr": 9,
+    "name": "Südstaaten & West Coast",
+    "yt": "PLDqWkIQFSsl4",
+    "farbe": "#d98b5f",
+    "raw": 10
+  }
+]

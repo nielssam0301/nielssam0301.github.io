@@ -1,0 +1,14 @@
+// ============================================================
+//  HIER TRÄGST DU DEINE PLAYLISTS EIN
+//  Jede Playlist ist ein Block { ... }. Zum Hinzufügen einfach
+//  einen Block kopieren, Komma dazwischen nicht vergessen.
+//
+//  id        -> kommt in die Adresse: playlist.html?id=winterabend
+//               (nur Kleinbuchstaben, Zahlen, Bindestriche)
+//  farbe     -> Akzentfarbe der Seite (Hex-Code)
+//  cover     -> Bild in assets/covers/ ablegen, oder leer lassen ""
+//  spotify   -> Link zur Spotify-Playlist ("Teilen" > "Link kopieren")
+//  youtube   -> Link zur YouTube- / YouTube-Music-Playlist
+//  songs     -> Liste: { titel: "...", kuenstler: "..." }
+// ============================================================
+
