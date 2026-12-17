@@ -39,3 +39,12 @@ for v in vinyls:
 header = (root / "tools/header.txt").read_text(encoding="utf-8")
 (root / "data/playlists.js").write_text(header + "window.PLAYLISTS = " + json.dumps(out, ensure_ascii=False, indent=2) + ";\n", encoding="utf-8")
 print("ok", [(p["id"], len(p["songs"]), [len(s["songs"]) for s in p.get("seiten", [])]) for p in out])
+
+# Cache-Busting: hängt ?v=<Prüfsumme> an CSS/JS, damit Änderungen sofort ankommen
+import hashlib, re
+files = ["assets/app.js", "assets/style.css", "data/playlists.js"]
+ver = hashlib.md5(b"".join((root / f).read_bytes() for f in files)).hexdigest()[:8]
+pat = re.compile(r'((?:\.\./\.\./)?(?:assets/app\.js|assets/style\.css|data/playlists\.js))(\?v=\w+)?"')
+for page in [root / "index.html", root / "playlist.html", *sorted((root / "vinyl").glob("*/index.html"))]:
+    page.write_text(pat.sub(rf'\1?v={ver}"', page.read_text(encoding="utf-8")), encoding="utf-8")
+print("Version", ver)
