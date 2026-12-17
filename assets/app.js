@@ -263,7 +263,6 @@ function renderShelf(root) {
     <a class="record-card" href="${href}" style="--accent:${esc(p.farbe || "")}">
       ${vinylHtml(p)}
       <h3>${initialHtml(p.name)}</h3>
-      <p>${esc(p.untertitel)}</p>
     </a>`;
     // Platte mit zwei Seiten: Side A / Side B schon im Regal wählbar
     const s = p.seiten;

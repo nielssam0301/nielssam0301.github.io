@@ -296,6 +296,6 @@ h1 {
 }
 @media (prefers-reduced-motion: reduce) { .sleeve, .sleeve.here::after { transition: none; animation: none; } }
 
-.record-card h3 .initial { color: var(--accent); }
+.record-card h3 .initial { color: color-mix(in srgb, var(--accent) 38%, var(--text)); }
 .vinyl .num { display: none; }
 .two-sided .card-main { touch-action: pan-y; }
