@@ -235,10 +235,10 @@ h1 {
 /* ===== Plattenkiste ===== */
 .crate-wrap { margin-top: 56px; }
 .crate-wrap .section-title { margin-bottom: 0; }
-.crate { position: relative; margin-top: 8px; }
+.crate { position: relative; margin-top: -16px; }
 .crate-rack {
   display: flex; align-items: flex-end; overflow-x: auto; overflow-y: hidden;
-  padding: 62px 76px 0 18px; justify-content: safe center; scrollbar-width: thin; scrollbar-color: var(--line) transparent;
+  padding: 88px 76px 0 18px; justify-content: safe center; scrollbar-width: thin; scrollbar-color: var(--line) transparent;
 }
 .sleeve {
   position: relative; flex: 0 0 auto; width: 118px; height: 118px; margin-right: -58px;
@@ -263,7 +263,7 @@ h1 {
 }
 .sleeve .tag small { margin-left: 6px; color: var(--muted); font-size: 12px; }
 .sleeve:hover, .sleeve:focus-visible {
-  transform: translateY(-22px) rotate(0) scale(1.18); margin-right: 6px; margin-left: 20px;
+  transform: translateY(-16px) rotate(0) scale(1.14); margin-right: 6px; margin-left: 20px;
   z-index: 100; outline: none;
 }
 .sleeve:hover .tag, .sleeve:focus-visible .tag { opacity: 1; }
