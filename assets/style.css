@@ -298,3 +298,4 @@ h1 {
 
 .record-card h3 .initial { color: var(--accent); }
 .vinyl .num { display: none; }
+.two-sided .card-main { touch-action: pan-y; }

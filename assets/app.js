@@ -295,10 +295,23 @@ function renderShelf(root) {
       if (v) { v.color = color; drawVinyl(v.canvas, color, v.angle); }
       vinyl.classList.remove("flip"); void vinyl.offsetWidth; vinyl.classList.add("flip");
     };
+    const touch = matchMedia("(hover: none)").matches;
     card.querySelectorAll(".pick-side").forEach(b => {
       b.addEventListener("mouseenter", () => show(+b.dataset.i));
-      b.addEventListener("focus", () => show(+b.dataset.i));
+      if (!touch) b.addEventListener("focus", () => show(+b.dataset.i));
+      // Handy: erster Tipp wählt nur die Seite, zweiter Tipp öffnet sie
+      b.addEventListener("click", e => {
+        if (touch && +b.dataset.i !== cur) { e.preventDefault(); show(+b.dataset.i); }
+      });
     });
+    // Handy: über die Platte wischen dreht sie um
+    let sx = 0, sy = 0, swiped = false;
+    main.addEventListener("touchstart", e => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; swiped = false; }, { passive: true });
+    main.addEventListener("touchend", e => {
+      const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+      if (Math.abs(dx) > 35 && Math.abs(dx) > Math.abs(dy) * 1.5) { swiped = true; show((cur + 1) % p.seiten.length); }
+    });
+    main.addEventListener("click", e => { if (swiped) { e.preventDefault(); swiped = false; } });
   });
 }
 
