@@ -19,7 +19,7 @@ def yt(i):
 for v in vinyls:
     songs = load(f"{v.get('raw', v['nr']):02d}")
     out.append({
-        "id": str(v["nr"]), "name": v["name"], "untertitel": f"Vinyl Nr. {v['nr']}",
+        "id": str(v["nr"]), "name": v["name"], "untertitel": v.get("genre") or f"Vinyl Nr. {v['nr']}",
         "beschreibung": v.get("beschreibung", ""), "farbe": v["farbe"], "cover": v.get("cover", ""),
         "spotify": v.get("spotify", ""),
         "youtube": yt(v.get("yt", "")),

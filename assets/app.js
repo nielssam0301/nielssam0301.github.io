@@ -253,13 +253,16 @@ function crateHtml(cur, curIdx) {
     </section>`;
 }
 
+// Erster Buchstabe leuchtet in der Akzentfarbe (zusammen: C-H-A-R-L-I-N-E-S)
+const initialHtml = name => `<span class="initial">${esc([...name][0] || "")}</span>${esc([...name].slice(1).join(""))}`;
+
 function renderShelf(root) {
   root.innerHTML = (window.PLAYLISTS || []).map(p => {
     const href = `vinyl/${encodeURIComponent(p.id)}/`;
     if (!p.seiten) return `
     <a class="record-card" href="${href}" style="--accent:${esc(p.farbe || "")}">
       ${vinylHtml(p)}
-      <h3>${esc(p.name)}</h3>
+      <h3>${initialHtml(p.name)}</h3>
       <p>${esc(p.untertitel)}</p>
     </a>`;
     // Platte mit zwei Seiten: Side A / Side B schon im Regal wählbar
@@ -268,7 +271,7 @@ function renderShelf(root) {
     <div class="record-card two-sided" data-id="${esc(p.id)}" style="--accent:${esc(s[0].farbe || p.farbe || "")}">
       <a class="card-main" href="${href}">
         ${vinylHtml({ ...p, farbe: s[0].farbe || p.farbe })}
-        <h3>${esc(s[0].name)}</h3>
+        <h3>${initialHtml(s[0].name)}</h3>
       </a>
       <div class="pick">${s.map((x, i) => `
         <a class="pick-side${i ? "" : " on"}" href="${href}${i ? "#" + "abcdefgh"[i] : ""}" data-i="${i}">Side ${"ABCDEFGH"[i]}</a>`).join("")}
@@ -285,7 +288,7 @@ function renderShelf(root) {
       cur = i;
       const x = p.seiten[i], color = x.farbe || p.farbe;
       card.style.setProperty("--accent", color);
-      h3.textContent = x.name;
+      h3.innerHTML = i ? esc(x.name) : initialHtml(x.name);
       main.href = card.querySelectorAll(".pick-side")[i].getAttribute("href");
       card.querySelectorAll(".pick-side").forEach((b, j) => b.classList.toggle("on", j === i));
       const v = vinylItems.find(v => v.el === vinyl);

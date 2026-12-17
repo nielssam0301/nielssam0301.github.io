@@ -289,3 +289,5 @@ h1 {
   .crate-front span { font-size: 13px; }
 }
 @media (prefers-reduced-motion: reduce) { .sleeve, .sleeve.here::after { transition: none; animation: none; } }
+
+.record-card h3 .initial { color: var(--accent); }
