@@ -228,12 +228,49 @@ function renderSide(root, p, sides, idx, flip) {
 }
 
 function renderShelf(root) {
-  root.innerHTML = (window.PLAYLISTS || []).map(p => `
-    <a class="record-card" href="vinyl/${encodeURIComponent(p.id)}/" style="--accent:${esc(p.farbe || "")}">
+  root.innerHTML = (window.PLAYLISTS || []).map(p => {
+    const href = `vinyl/${encodeURIComponent(p.id)}/`;
+    if (!p.seiten) return `
+    <a class="record-card" href="${href}" style="--accent:${esc(p.farbe || "")}">
       ${vinylHtml(p)}
       <h3>${esc(p.name)}</h3>
-      <p>${esc(p.untertitel)}${p.seiten ? " · Side A & B" : ""}</p>
-    </a>`).join("");
+      <p>${esc(p.untertitel)}</p>
+    </a>`;
+    // Platte mit zwei Seiten: Side A / Side B schon im Regal wählbar
+    const s = p.seiten;
+    return `
+    <div class="record-card two-sided" data-id="${esc(p.id)}" style="--accent:${esc(s[0].farbe || p.farbe || "")}">
+      <a class="card-main" href="${href}">
+        ${vinylHtml({ ...p, farbe: s[0].farbe || p.farbe })}
+        <h3>${esc(s[0].name)}</h3>
+      </a>
+      <div class="pick">${s.map((x, i) => `
+        <a class="pick-side${i ? "" : " on"}" href="${href}${i ? "#" + "abcdefgh"[i] : ""}" data-i="${i}">Side ${"ABCDEFGH"[i]}</a>`).join("")}
+      </div>
+    </div>`;
+  }).join("");
+
+  root.querySelectorAll(".two-sided").forEach(card => {
+    const p = window.PLAYLISTS.find(x => x.id === card.dataset.id);
+    const main = card.querySelector(".card-main"), h3 = card.querySelector("h3"), vinyl = card.querySelector(".vinyl");
+    let cur = 0;
+    const show = i => {
+      if (i === cur) return;
+      cur = i;
+      const x = p.seiten[i], color = x.farbe || p.farbe;
+      card.style.setProperty("--accent", color);
+      h3.textContent = x.name;
+      main.href = card.querySelectorAll(".pick-side")[i].getAttribute("href");
+      card.querySelectorAll(".pick-side").forEach((b, j) => b.classList.toggle("on", j === i));
+      const v = vinylItems.find(v => v.el === vinyl);
+      if (v) { v.color = color; drawVinyl(v.canvas, color, v.angle); }
+      vinyl.classList.remove("flip"); void vinyl.offsetWidth; vinyl.classList.add("flip");
+    };
+    card.querySelectorAll(".pick-side").forEach(b => {
+      b.addEventListener("mouseenter", () => show(+b.dataset.i));
+      b.addEventListener("focus", () => show(+b.dataset.i));
+    });
+  });
 }
 
 document.addEventListener("DOMContentLoaded", () => {
