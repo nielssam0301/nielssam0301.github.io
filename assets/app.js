@@ -166,7 +166,7 @@ function renderSide(root, p, sides, idx, flip) {
   const spId = spotifyPlaylistId(s.spotify);
 
   const buttons = [
-    ytId ? `<button class="btn primary" id="playBtn">${icons.play} Hier abspielen</button>` : "",
+    ytId ? `<button class="btn primary" id="playBtn">${icons.play} Press play &amp; float away</button>` : "",
     s.spotify ? `<a class="btn" href="${esc(s.spotify)}" target="_blank" rel="noopener">${icons.spotify} Spotify</a>` : "",
     s.youtube ? `<a class="btn" href="${esc(s.youtube.replace("www.youtube.com", "music.youtube.com"))}" target="_blank" rel="noopener">${icons.youtube} YouTube Music</a>` : ""
   ].join("");
