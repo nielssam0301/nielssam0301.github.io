@@ -2706,6 +2706,10 @@ window.PLAYLISTS = [
       {
         "titel": "Small Steps",
         "kuenstler": "FÄM und XXJULÍA"
+      },
+      {
+        "titel": "Slow Jamz",
+        "kuenstler": "Twista, Kanye West und Jamie Foxx"
       }
     ]
   },
@@ -3650,6 +3654,10 @@ window.PLAYLISTS = [
       {
         "titel": "BOB MARLEY & THE WAILING WAILERS - I'm Hurting Inside [1967]",
         "kuenstler": "Bionic Dub"
+      },
+      {
+        "titel": "Your House",
+        "kuenstler": "Steel Pulse"
       }
     ]
   },
