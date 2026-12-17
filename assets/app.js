@@ -182,14 +182,14 @@ function renderSide(root, p, sides, idx, flip) {
     <li><span class="no">${trackNo(i, songs.length)}</span>
         <span class="title">${esc(t.titel)}</span>
         <span class="artist">${esc(t.kuenstler)}</span></li>`).join("");
-  const label = sides.length > 1 ? `${p.untertitel} · Side ${idx ? "B" : "A"}` : p.untertitel;
+  const label = sides.length > 1 ? `Side ${idx ? "B" : "A"}` : "";
 
   root.innerHTML = `
     ${switcher}
     <section class="hero">
       ${vinylHtml({ ...p, farbe: s.farbe || p.farbe }, flip ? "flip" : "")}
       <div>
-        <div class="kicker">${esc(label)}</div>
+        ${label ? `<div class="kicker">${esc(label)}</div>` : ""}
         <h1>${esc(s.name)}</h1>
         <p class="desc">${esc(s.beschreibung || "")}</p>
         <div class="buttons">${buttons}</div>
