@@ -56,7 +56,7 @@ function startVinyls() {
     if (vinylItems.some(v => v.el === el)) return;
     const v = { el, canvas: el.querySelector("canvas"), color: el.dataset.color, angle: .75, speed: 0 };
     drawVinyl(v.canvas, v.color, v.angle);
-    const card = el.closest(".record-card");
+    const card = el.closest(".record-card, .sleeve");
     if (card) {
       card.addEventListener("mouseenter", () => v.hover = true);
       card.addEventListener("mouseleave", () => v.hover = false);
@@ -200,6 +200,7 @@ function renderSide(root, p, sides, idx, flip) {
     <h2 class="section-title">Titelliste <small>${songs.length ? songs.length + " Songs" : "kommt bald"}</small></h2>
     ${songs.length ? `<ol class="tracks${songs.length > 25 ? " collapsed" : ""}">${tracks}</ol>` : ""}
     ${songs.length > 25 ? `<button class="btn more" id="moreBtn">Alle ${songs.length} Songs anzeigen</button>` : ""}`;
+  root.insertAdjacentHTML("beforeend", crateHtml(p, idx));
   startVinyls();
 
   const turnBtn = document.getElementById("turnBtn");
@@ -225,6 +226,31 @@ function renderSide(root, p, sides, idx, flip) {
     document.getElementById("player").innerHTML =
       `<iframe class="sp" src="https://open.spotify.com/embed/playlist/${spId}" allow="encrypted-media"></iframe>`;
   }
+}
+
+// ---- Plattenkiste unten auf jeder Playlist-Seite: schnell weiterstöbern ----
+function crateHtml(cur, curIdx) {
+  const base = document.body.dataset.id ? "../" : "vinyl/";      // vinyl/N/ oder playlist.html
+  const items = [];
+  (window.PLAYLISTS || []).forEach(p => (p.seiten || [p]).forEach((x, i) => items.push({
+    href: `${base}${encodeURIComponent(p.id)}/${i ? "#b" : ""}`,
+    name: x.name, farbe: x.farbe || p.farbe, here: p.id === cur.id && i === curIdx,
+    side: p.seiten ? `Side ${i ? "B" : "A"}` : ""
+  })));
+  return `
+    <section class="crate-wrap" aria-label="Weitere Platten">
+      <h2 class="section-title">Weiterstöbern <small>${items.length} Platten in der Kiste</small></h2>
+      <div class="crate">
+        <div class="crate-rack">${items.map((x, n) => `
+          <a class="sleeve${x.here ? " here" : ""}" href="${esc(x.href)}" style="--accent:${esc(x.farbe)};--n:${n}"
+             ${x.here ? 'aria-current="page"' : ""}>
+            <span class="tag">${esc(x.name)}${x.side ? `<small>${x.side}</small>` : ""}</span>
+            ${vinylHtml({ farbe: x.farbe })}
+          </a>`).join("")}
+        </div>
+        <div class="crate-front"><span>♪ Digital Jukebox ♪</span></div>
+      </div>
+    </section>`;
 }
 
 function renderShelf(root) {

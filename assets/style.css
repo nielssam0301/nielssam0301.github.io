@@ -231,3 +231,61 @@ h1 {
   .pick { gap: 4px; }
   .pick-side { font-size: 11px; padding: 2px 5px; }
 }
+
+/* ===== Plattenkiste ===== */
+.crate-wrap { margin-top: 56px; }
+.crate-wrap .section-title { margin-bottom: 0; }
+.crate { position: relative; margin-top: 8px; }
+.crate-rack {
+  display: flex; align-items: flex-end; overflow-x: auto; overflow-y: hidden;
+  padding: 62px 76px 0 18px; justify-content: safe center; scrollbar-width: thin; scrollbar-color: var(--line) transparent;
+}
+.sleeve {
+  position: relative; flex: 0 0 auto; width: 118px; height: 118px; margin-right: -58px;
+  display: grid; place-items: start center; text-decoration: none; color: inherit;
+  background: var(--accent); border: 3px solid var(--bg); border-radius: 4px;
+  box-shadow: 4px 0 0 rgba(0,0,0,.35), inset 0 0 0 4px rgba(255,255,255,.12);
+  transform: translateY(8px) rotate(-4deg); transform-origin: bottom center;
+  transition: transform .18s steps(3), margin .18s steps(3);
+  z-index: calc(1 + var(--n));
+}
+.sleeve::before { /* Pixel-Streifen auf der Hülle */
+  content: ""; position: absolute; inset: 8px; border-radius: 2px;
+  background: repeating-linear-gradient(0deg, rgba(0,0,0,.08) 0 4px, transparent 4px 8px);
+}
+.sleeve .vinyl { position: relative; width: 70%; max-width: none; margin: 9px 0 0; }
+.sleeve .num { display: none; }
+.sleeve .tag {
+  position: absolute; bottom: calc(100% + 8px); left: 50%; transform: translateX(-50%);
+  white-space: nowrap; font: 15px var(--pixel); color: var(--text);
+  background: var(--bg-2); border: 2px solid var(--accent); border-radius: 6px; padding: 3px 9px;
+  opacity: 0; pointer-events: none; transition: opacity .12s;
+}
+.sleeve .tag small { margin-left: 6px; color: var(--muted); font-size: 12px; }
+.sleeve:hover, .sleeve:focus-visible {
+  transform: translateY(-22px) rotate(0) scale(1.18); margin-right: 6px; margin-left: 20px;
+  z-index: 100; outline: none;
+}
+.sleeve:hover .tag, .sleeve:focus-visible .tag { opacity: 1; }
+.sleeve.here { transform: translateY(-8px) rotate(0); }
+.sleeve.here::after {
+  content: "▼"; position: absolute; top: -26px; left: 50%; transform: translateX(-50%);
+  font: 14px var(--pixel); color: var(--accent); animation: blink 1s steps(1) infinite;
+}
+.sleeve.here:hover::after { display: none; }
+.crate-front {
+  position: relative; z-index: 200; height: 50px; margin-top: -30px;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 46px, rgba(0,0,0,.18) 46px 50px),
+    linear-gradient(#8a5a3c, #74492f);
+  border: 3px solid #3a2418; border-radius: 6px;
+  box-shadow: inset 0 4px 0 rgba(255,255,255,.12), inset 0 -4px 0 rgba(0,0,0,.25), 6px 6px 0 var(--shadow);
+  display: grid; place-items: center; pointer-events: none;
+}
+.crate-front span { font: 16px var(--pixel); color: #f3d9b8; opacity: .85; letter-spacing: 2px; }
+@media (max-width: 600px) {
+  .sleeve { width: 92px; height: 92px; margin-right: -44px; }
+  .crate-front { height: 44px; margin-top: -26px; }
+  .crate-front span { font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) { .sleeve, .sleeve.here::after { transition: none; animation: none; } }
