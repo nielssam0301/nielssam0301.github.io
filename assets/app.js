@@ -239,7 +239,7 @@ function crateHtml(cur, curIdx) {
   })));
   return `
     <section class="crate-wrap" aria-label="Weitere Platten">
-      <h2 class="section-title">Weiterstöbern <small>${items.length} Platten in der Kiste</small></h2>
+      <h2 class="section-title">Change your mood <small>more to explore</small></h2>
       <div class="crate">
         <div class="crate-rack">${items.map((x, n) => `
           <a class="sleeve${x.here ? " here" : ""}" href="${esc(x.href)}" style="--accent:${esc(x.farbe)};--n:${n}"
