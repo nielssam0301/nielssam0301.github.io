@@ -1506,10 +1506,6 @@ window.PLAYLISTS = [
         "kuenstler": "Eric Prydz"
       },
       {
-        "titel": "Call on Me (Radio Mix)",
-        "kuenstler": "Eric Prydz"
-      },
-      {
         "titel": "Good Life",
         "kuenstler": "Inner City und Kevin Saunderson"
       },
@@ -2071,10 +2067,6 @@ window.PLAYLISTS = [
         "kuenstler": "$uicideboy$"
       },
       {
-        "titel": "Bloody 98 (feat. Ghostemane)",
-        "kuenstler": "$uicideboy$"
-      },
-      {
         "titel": "BLOODSWEAT",
         "kuenstler": "$uicideboy$"
       },
@@ -2139,20 +2131,12 @@ window.PLAYLISTS = [
         "kuenstler": "$uicideboy$"
       },
       {
-        "titel": "2nd Hand",
-        "kuenstler": "$uicideboy$"
-      },
-      {
         "titel": "Napoleon",
         "kuenstler": "$uicideboy$"
       },
       {
         "titel": "Void",
         "kuenstler": "Pouya"
-      },
-      {
-        "titel": "Red Rum",
-        "kuenstler": "Resentvul"
       },
       {
         "titel": "Red Rum",
@@ -2276,10 +2260,6 @@ window.PLAYLISTS = [
       },
       {
         "titel": "Now I'm Up to My Neck with Offers",
-        "kuenstler": "$uicideboy$"
-      },
-      {
-        "titel": "Exodus",
         "kuenstler": "$uicideboy$"
       },
       {
@@ -4670,10 +4650,6 @@ window.PLAYLISTS = [
       {
         "titel": "But How (I Growl)",
         "kuenstler": "JuiceTheKidd"
-      },
-      {
-        "titel": "Spine",
-        "kuenstler": "Teddy"
       },
       {
         "titel": "Thouxanbanfauni, Lil Peep, Lil Tracy - In Dis Bih (Prod. Charlie Shuffler)",
