@@ -2692,10 +2692,6 @@ window.PLAYLISTS = [
         "kuenstler": "Jesse Powell"
       },
       {
-        "titel": "Shackles",
-        "kuenstler": "The Worship Crew"
-      },
-      {
         "titel": "So Much More",
         "kuenstler": "Miu"
       },
@@ -2710,6 +2706,306 @@ window.PLAYLISTS = [
       {
         "titel": "Slow Jamz",
         "kuenstler": "Twista, Kanye West und Jamie Foxx"
+      },
+      {
+        "titel": "Gangsta Lovin' (feat. Alicia Keys)",
+        "kuenstler": "Eve"
+      },
+      {
+        "titel": "Heartbreaker (mit Da Brat & Missy Elliott)",
+        "kuenstler": "Mariah Carey"
+      },
+      {
+        "titel": "Fantasy (feat. O.D.B.)",
+        "kuenstler": "Mariah Carey"
+      },
+      {
+        "titel": "Crush on You [Remix] (feat. Lil' Cease)",
+        "kuenstler": "Lil' Kim"
+      },
+      {
+        "titel": "Can't You See (feat. Notorious B.I.G.)",
+        "kuenstler": "Total"
+      },
+      {
+        "titel": "Loungin (Who Do Ya Luv) (Remix) (feat. Total)",
+        "kuenstler": "LL COOL J"
+      },
+      {
+        "titel": "U Know What's Up (feat. Lisa \"Left Eye\" Lopes)",
+        "kuenstler": "Donell Jones"
+      },
+      {
+        "titel": "If Your Girl Only Knew",
+        "kuenstler": "Aaliyah"
+      },
+      {
+        "titel": "Creep",
+        "kuenstler": "TLC"
+      },
+      {
+        "titel": "Only You [Bad Boy Remix] (mit The Notorious B.I.G. & Ma$e)",
+        "kuenstler": "112"
+      },
+      {
+        "titel": "My Boo (Hitman's Club Mix)",
+        "kuenstler": "Ghost Town DJs"
+      },
+      {
+        "titel": "Oops (Oh My) (feat. Missy Elliott)",
+        "kuenstler": "Tweet"
+      },
+      {
+        "titel": "Swing My Way",
+        "kuenstler": "K.P. & Envyi"
+      },
+      {
+        "titel": "I'm Gonna Be Alright (feat. Nas)",
+        "kuenstler": "Jennifer Lopez"
+      },
+      {
+        "titel": "Best Of Me RMX",
+        "kuenstler": "Mya"
+      },
+      {
+        "titel": "Knock Knock",
+        "kuenstler": "Monica"
+      },
+      {
+        "titel": "Bartender (feat. Akon)",
+        "kuenstler": "T-Pain"
+      },
+      {
+        "titel": "I Know What You Want (feat. Flipmode Squad)",
+        "kuenstler": "Busta Rhymes und Mariah Carey"
+      },
+      {
+        "titel": "At Your Best (You Are Love) (Gangstar Child Remix)",
+        "kuenstler": "Aaliyah"
+      },
+      {
+        "titel": "You Re Tne One I Love",
+        "kuenstler": "Shola Ama"
+      },
+      {
+        "titel": "More Than A Woman",
+        "kuenstler": "Aaliyah"
+      },
+      {
+        "titel": "Don’t Waste My Time",
+        "kuenstler": "Sa Deuce"
+      },
+      {
+        "titel": "Say My Name",
+        "kuenstler": "Destiny's Child"
+      },
+      {
+        "titel": "Love Like This",
+        "kuenstler": "Faith Evans"
+      },
+      {
+        "titel": "I Need a Girl (Pt. 2) (mit Ginuwine, Loon & Mario Winans)",
+        "kuenstler": "Diddy"
+      },
+      {
+        "titel": "Hey Lover (feat. Boyz II Men)",
+        "kuenstler": "LL COOL J"
+      },
+      {
+        "titel": "Fu-Gee-La",
+        "kuenstler": "Fugees"
+      },
+      {
+        "titel": "I'm Not Feeling You",
+        "kuenstler": "Yvette Michele"
+      },
+      {
+        "titel": "You're Makin' Me High",
+        "kuenstler": "Toni Braxton"
+      },
+      {
+        "titel": "My Lovin' (You're Never Gonna Get It)",
+        "kuenstler": "En Vogue"
+      },
+      {
+        "titel": "Kissin' You",
+        "kuenstler": "Total"
+      },
+      {
+        "titel": "Let Me Blow Ya Mind (feat. Gwen Stefani)",
+        "kuenstler": "Eve"
+      },
+      {
+        "titel": "Baby",
+        "kuenstler": "Brandy"
+      },
+      {
+        "titel": "Can We (feat. Missy \"Misdemeanor\" Elliott)",
+        "kuenstler": "SWV"
+      },
+      {
+        "titel": "You're the One",
+        "kuenstler": "SWV"
+      },
+      {
+        "titel": "Doo Wop (That Thing)",
+        "kuenstler": "Lauryn Hill"
+      },
+      {
+        "titel": "If I Could Go",
+        "kuenstler": "Angie Martinez"
+      },
+      {
+        "titel": "Buy U a Drank (Shawty Snappin') (feat. Yung Joc)",
+        "kuenstler": "T-Pain"
+      },
+      {
+        "titel": "Make It Hot (mit Missy Elliott & Mocha)",
+        "kuenstler": "Nicole"
+      },
+      {
+        "titel": "Overnight Celebrity (feat. Miri Ben-Ari)",
+        "kuenstler": "Twista"
+      },
+      {
+        "titel": "Let Me Hold You (feat. Omarion)",
+        "kuenstler": "Bow Wow"
+      },
+      {
+        "titel": "I'm Sprung 2 (mit YoungBloodZ & Trick Daddy)",
+        "kuenstler": "T-Pain"
+      },
+      {
+        "titel": "Frontin' (Club Mix) (feat. JAY-Z)",
+        "kuenstler": "Pharrell Williams"
+      },
+      {
+        "titel": "Sunshine (feat. Lea)",
+        "kuenstler": "Lil' Flip"
+      },
+      {
+        "titel": "You (feat. Lil Wayne)",
+        "kuenstler": "Lloyd"
+      },
+      {
+        "titel": "Weak",
+        "kuenstler": "SWV"
+      },
+      {
+        "titel": "Don't Let Go (Love)",
+        "kuenstler": "En Vogue"
+      },
+      {
+        "titel": "If You Love Me",
+        "kuenstler": "Brownstone"
+      },
+      {
+        "titel": "The Boy Is Mine",
+        "kuenstler": "Brandy und Monica"
+      },
+      {
+        "titel": "Honey (Bad Boy Remix) (mit Mase & The Lox)",
+        "kuenstler": "Mariah Carey"
+      },
+      {
+        "titel": "Let's Get Down (feat. DJ Quik)",
+        "kuenstler": "Tony! Toni! Toné!"
+      },
+      {
+        "titel": "Hey Mr. D.J.",
+        "kuenstler": "Zhané"
+      },
+      {
+        "titel": "Take It To The Front",
+        "kuenstler": "Vybe"
+      },
+      {
+        "titel": "Around The Way Girl",
+        "kuenstler": "LL COOL J"
+      },
+      {
+        "titel": "Go Deep",
+        "kuenstler": "Janet Jackson"
+      },
+      {
+        "titel": "Baby",
+        "kuenstler": "Ashanti"
+      },
+      {
+        "titel": "What'chu Like (feat. Tyrese)",
+        "kuenstler": "Da Brat"
+      },
+      {
+        "titel": "I Like the Way (The Kissing Game)",
+        "kuenstler": "Hi-Five"
+      },
+      {
+        "titel": "Try Again",
+        "kuenstler": "Aaliyah"
+      },
+      {
+        "titel": "Back & Forth",
+        "kuenstler": "Aaliyah"
+      },
+      {
+        "titel": "Happy",
+        "kuenstler": "Ashanti"
+      },
+      {
+        "titel": "Best Friend",
+        "kuenstler": "Brandy"
+      },
+      {
+        "titel": "Best Friend (Remix)",
+        "kuenstler": "50 Cent und Olivia"
+      },
+      {
+        "titel": "Rock The Boat",
+        "kuenstler": "Aaliyah"
+      },
+      {
+        "titel": "T-Shirt & Panties (feat. Jamie Fox)",
+        "kuenstler": "Adina Howard"
+      },
+      {
+        "titel": "Don't Walk Away",
+        "kuenstler": "Jade"
+      },
+      {
+        "titel": "Right Here (Human Nature Radio Mix)",
+        "kuenstler": "SWV"
+      },
+      {
+        "titel": "Why Don't We Fall in Love",
+        "kuenstler": "Amerie"
+      },
+      {
+        "titel": "Just Kickin' It",
+        "kuenstler": "Xscape"
+      },
+      {
+        "titel": "Like This And Like That (feat. Mr. Malik)",
+        "kuenstler": "Monica"
+      },
+      {
+        "titel": "Into You [Main Mix] (feat. Tamia)",
+        "kuenstler": "Fabolous"
+      },
+      {
+        "titel": "One In A Million",
+        "kuenstler": "Aaliyah"
+      },
+      {
+        "titel": "I'm So Into You",
+        "kuenstler": "SWV"
+      },
+      {
+        "titel": "Candy Rain",
+        "kuenstler": "Soul For Real"
+      },
+      {
+        "titel": "Shackles (Praise You)",
+        "kuenstler": "Mary Mary"
       }
     ]
   },
@@ -3414,6 +3710,22 @@ window.PLAYLISTS = [
       {
         "titel": "Lil Boosie ft. Webbie - Smoking on Purple [with Lyrics!]",
         "kuenstler": "Alex Luu"
+      },
+      {
+        "titel": "I Get Around (feat. Digital Underground)",
+        "kuenstler": "2Pac"
+      },
+      {
+        "titel": "Love To Smoke",
+        "kuenstler": "Wiz Khalifa"
+      },
+      {
+        "titel": "Do for Love",
+        "kuenstler": "2Pac"
+      },
+      {
+        "titel": "Not Tonight [Remix] (mit Angie Martinez, Da Brat, Left Eye & Missy \"Misdemeanor\" Elliott)",
+        "kuenstler": "Lil' Kim"
       }
     ]
   },
