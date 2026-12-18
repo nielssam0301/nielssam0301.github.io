@@ -3720,10 +3720,6 @@ window.PLAYLISTS = [
         "kuenstler": "2Pac"
       },
       {
-        "titel": "Love To Smoke",
-        "kuenstler": "Wiz Khalifa"
-      },
-      {
         "titel": "Do for Love",
         "kuenstler": "2Pac"
       },
