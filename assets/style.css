@@ -314,4 +314,4 @@ h1 {
   clip-path: polygon(12px 0, 100% 0, 100% 100%, 12px 100%, 0 50%, 12px 0, 13px 2px, 2.5px 50%, 13px calc(100% - 2px), calc(100% - 2px) calc(100% - 2px), calc(100% - 2px) 2px, 13px 2px);
 }
 @media (max-width: 600px) { .etikett { font-size: 10px; top: 4px; right: -4px; padding: 3px 6px 3px 14px; } }
-.crate-wrap .section-title small { font-family: var(--pixel); font-size: 15px; color: var(--muted); }
+.section-title small { font-family: var(--pixel); font-size: 15px; color: var(--muted); }
