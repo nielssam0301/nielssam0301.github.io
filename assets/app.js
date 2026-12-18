@@ -260,7 +260,8 @@ function renderShelf(root) {
   root.innerHTML = (window.PLAYLISTS || []).map(p => {
     const href = `vinyl/${encodeURIComponent(p.id)}/`;
     if (!p.seiten) return `
-    <a class="record-card" href="${href}" style="--accent:${esc(p.farbe || "")}">
+    <a class="record-card${p.etikett ? " tagged" : ""}" href="${href}" style="--accent:${esc(p.farbe || "")}">
+      ${p.etikett ? `<span class="etikett">${esc(p.etikett)}</span>` : ""}
       ${vinylHtml(p)}
       <h3>${initialHtml(p.name)}</h3>
     </a>`;

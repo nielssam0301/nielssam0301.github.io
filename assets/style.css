@@ -299,3 +299,18 @@ h1 {
 .record-card h3 .initial { color: color-mix(in srgb, var(--accent) 38%, var(--text)); }
 .vinyl .num { display: none; }
 .two-sided .card-main { touch-action: pan-y; }
+
+/* Etikett am Lieblingsalbum (in vinyls.json: "etikett") */
+.record-card.tagged { position: relative; }
+.etikett {
+  position: absolute; top: 22px; right: 4px; z-index: 2; transform: rotate(8deg);
+  font: 15px var(--pixel); color: var(--accent); white-space: nowrap; padding: 5px 11px 5px 20px;
+  background: radial-gradient(circle at 9px 50%, var(--accent) 0 3px, transparent 3.5px), var(--bg-2);
+  clip-path: polygon(12px 0, 100% 0, 100% 100%, 12px 100%, 0 50%);
+  filter: drop-shadow(0 0 0 var(--accent));
+}
+.etikett::before { /* lila Rand in Etikettenform */
+  content: ""; position: absolute; inset: 0; z-index: -1; background: var(--accent);
+  clip-path: polygon(12px 0, 100% 0, 100% 100%, 12px 100%, 0 50%, 12px 0, 13px 2px, 2.5px 50%, 13px calc(100% - 2px), calc(100% - 2px) calc(100% - 2px), calc(100% - 2px) 2px, 13px 2px);
+}
+@media (max-width: 600px) { .etikett { font-size: 10px; top: 4px; right: -4px; padding: 3px 6px 3px 14px; } }

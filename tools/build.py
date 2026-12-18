@@ -22,6 +22,7 @@ for v in vinyls:
         "id": str(v["nr"]), "name": v["name"], "untertitel": v.get("genre") or f"Vinyl Nr. {v['nr']}",
         "beschreibung": v.get("beschreibung", ""), "farbe": v["farbe"], "cover": v.get("cover", ""),
         "spotify": v.get("spotify", ""),
+        "etikett": v.get("etikett", ""),
         "youtube": yt(v.get("yt", "")),
         "songs": songs,
     })

@@ -21,6 +21,7 @@ window.PLAYLISTS = [
     "farbe": "#e8a33d",
     "cover": "",
     "spotify": "",
+    "etikett": "",
     "youtube": "https://music.youtube.com/playlist?list=PLJTIJtl7FYrk",
     "songs": [
       {
@@ -1413,6 +1414,7 @@ window.PLAYLISTS = [
     "farbe": "#b5e86e",
     "cover": "",
     "spotify": "",
+    "etikett": "",
     "youtube": "https://music.youtube.com/playlist?list=PLc--xPPeXnSM",
     "songs": [
       {
@@ -1781,6 +1783,7 @@ window.PLAYLISTS = [
     "farbe": "#e3242b",
     "cover": "",
     "spotify": "",
+    "etikett": "",
     "youtube": "https://music.youtube.com/playlist?list=PLJRvFrfy-NYk",
     "songs": [
       {
@@ -2545,6 +2548,7 @@ window.PLAYLISTS = [
     "farbe": "#b78be0",
     "cover": "",
     "spotify": "",
+    "etikett": "♥ on repeat",
     "youtube": "https://music.youtube.com/playlist?list=PLXwQ66x7o3lM",
     "songs": [
       {
@@ -3021,6 +3025,7 @@ window.PLAYLISTS = [
     "farbe": "#f26b1d",
     "cover": "",
     "spotify": "",
+    "etikett": "",
     "youtube": "https://music.youtube.com/playlist?list=PLDqWkIQFSsl4",
     "songs": [
       {
@@ -3737,6 +3742,7 @@ window.PLAYLISTS = [
     "farbe": "#3550d8",
     "cover": "",
     "spotify": "",
+    "etikett": "",
     "youtube": "https://music.youtube.com/playlist?list=PLPxueNebmzgs",
     "songs": [
       {
@@ -3837,6 +3843,7 @@ window.PLAYLISTS = [
     "farbe": "#6cc26a",
     "cover": "",
     "spotify": "",
+    "etikett": "",
     "youtube": "https://music.youtube.com/playlist?list=PLBPCPHqCmuYI",
     "songs": [
       {
@@ -3981,6 +3988,7 @@ window.PLAYLISTS = [
     "farbe": "#7aa7ff",
     "cover": "",
     "spotify": "",
+    "etikett": "",
     "youtube": "https://music.youtube.com/playlist?list=PLZaNYJLc3xDk",
     "songs": [
       {
@@ -4953,6 +4961,7 @@ window.PLAYLISTS = [
     "farbe": "#e0607e",
     "cover": "",
     "spotify": "",
+    "etikett": "",
     "youtube": "https://music.youtube.com/playlist?list=PLeZAp1y_pqv8",
     "songs": [
       {
