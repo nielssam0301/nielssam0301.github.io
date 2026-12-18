@@ -3006,6 +3006,10 @@ window.PLAYLISTS = [
       {
         "titel": "Shackles (Praise You)",
         "kuenstler": "Mary Mary"
+      },
+      {
+        "titel": "All Falls Down (feat. Syleena Johnson)",
+        "kuenstler": "Kanye West"
       }
     ]
   },
