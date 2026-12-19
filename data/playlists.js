@@ -513,10 +513,6 @@ window.PLAYLISTS = [
         "kuenstler": "Minsekinder"
       },
       {
-        "titel": "La Cheyenne (Slowed + Reverb)",
-        "kuenstler": "liannslz, ksuu, Jesp7Tearz und 1717177x"
-      },
-      {
         "titel": "Mi Guajira Bonita (My Beautiful Country Girl) [Cuba//Afro Folk]",
         "kuenstler": "Dj_Randori"
       }
@@ -1016,10 +1012,6 @@ window.PLAYLISTS = [
           {
             "titel": "Mamboeët",
             "kuenstler": "Minsekinder"
-          },
-          {
-            "titel": "La Cheyenne (Slowed + Reverb)",
-            "kuenstler": "liannslz, ksuu, Jesp7Tearz und 1717177x"
           },
           {
             "titel": "Mi Guajira Bonita (My Beautiful Country Girl) [Cuba//Afro Folk]",
