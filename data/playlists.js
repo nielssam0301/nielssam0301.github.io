@@ -20,7 +20,7 @@ window.PLAYLISTS = [
     "beschreibung": "",
     "farbe": "#e8a33d",
     "cover": "",
-    "spotify": "",
+    "spotify": "https://open.spotify.com/playlist/0bQgDxXDyFe5vvYhzGT731",
     "etikett": "",
     "youtube": "https://music.youtube.com/playlist?list=PLJTIJtl7FYrk",
     "songs": [
@@ -526,7 +526,7 @@ window.PLAYLISTS = [
         "name": "Café con Amor",
         "farbe": "#e8a33d",
         "beschreibung": "",
-        "spotify": "",
+        "spotify": "https://open.spotify.com/playlist/0bQgDxXDyFe5vvYhzGT731",
         "youtube": "https://music.youtube.com/playlist?list=PLJTIJtl7FYrk",
         "songs": [
           {
@@ -1031,7 +1031,7 @@ window.PLAYLISTS = [
         "name": "Bajo las Estrellas",
         "farbe": "#f08a6c",
         "beschreibung": "",
-        "spotify": "",
+        "spotify": "https://open.spotify.com/playlist/3jeQU6j0eGfgpycbgfpq0B",
         "youtube": "https://music.youtube.com/playlist?list=PLFk54rhyqx9s",
         "songs": [
           {
@@ -1413,7 +1413,7 @@ window.PLAYLISTS = [
     "beschreibung": "",
     "farbe": "#b5e86e",
     "cover": "",
-    "spotify": "",
+    "spotify": "https://open.spotify.com/playlist/72ByQ6fmufepUl1CQJJm5d",
     "etikett": "",
     "youtube": "https://music.youtube.com/playlist?list=PLc--xPPeXnSM",
     "songs": [
@@ -1778,7 +1778,7 @@ window.PLAYLISTS = [
     "beschreibung": "",
     "farbe": "#e3242b",
     "cover": "",
-    "spotify": "",
+    "spotify": "https://open.spotify.com/playlist/2mTkNW1S4WnGcyNmLBRuLB",
     "etikett": "",
     "youtube": "https://music.youtube.com/playlist?list=PLJRvFrfy-NYk",
     "songs": [
@@ -2527,7 +2527,7 @@ window.PLAYLISTS = [
     "beschreibung": "",
     "farbe": "#b78be0",
     "cover": "",
-    "spotify": "",
+    "spotify": "https://open.spotify.com/playlist/44FzYZ4pGPIcqgQOyxoYmz",
     "etikett": "♥ on repeat",
     "youtube": "https://music.youtube.com/playlist?list=PLXwQ66x7o3lM",
     "songs": [
@@ -2994,6 +2994,14 @@ window.PLAYLISTS = [
       {
         "titel": "All Falls Down (feat. Syleena Johnson)",
         "kuenstler": "Kanye West"
+      },
+      {
+        "titel": "Just Like That",
+        "kuenstler": "Zhané"
+      },
+      {
+        "titel": "Sittin' Up In My Room",
+        "kuenstler": "Brandy"
       }
     ]
   },
@@ -3004,7 +3012,7 @@ window.PLAYLISTS = [
     "beschreibung": "",
     "farbe": "#f26b1d",
     "cover": "",
-    "spotify": "",
+    "spotify": "https://open.spotify.com/playlist/7nNFMz2X7WZzM3yAieqxqT",
     "etikett": "",
     "youtube": "https://music.youtube.com/playlist?list=PLDqWkIQFSsl4",
     "songs": [
@@ -3721,7 +3729,7 @@ window.PLAYLISTS = [
     "beschreibung": "",
     "farbe": "#3550d8",
     "cover": "",
-    "spotify": "",
+    "spotify": "https://open.spotify.com/playlist/66esahT267bINqEwmCd8nT",
     "etikett": "",
     "youtube": "https://music.youtube.com/playlist?list=PLPxueNebmzgs",
     "songs": [
@@ -3822,7 +3830,7 @@ window.PLAYLISTS = [
     "beschreibung": "",
     "farbe": "#6cc26a",
     "cover": "",
-    "spotify": "",
+    "spotify": "https://open.spotify.com/playlist/5si8NbVs3RGFlIntxJgTdr",
     "etikett": "",
     "youtube": "https://music.youtube.com/playlist?list=PLBPCPHqCmuYI",
     "songs": [
@@ -3967,7 +3975,7 @@ window.PLAYLISTS = [
     "beschreibung": "",
     "farbe": "#7aa7ff",
     "cover": "",
-    "spotify": "",
+    "spotify": "https://open.spotify.com/playlist/3Xpo1jZ3AmIMx0Kh2VqN0H",
     "etikett": "",
     "youtube": "https://music.youtube.com/playlist?list=PLZaNYJLc3xDk",
     "songs": [
@@ -4936,7 +4944,7 @@ window.PLAYLISTS = [
     "beschreibung": "",
     "farbe": "#e0607e",
     "cover": "",
-    "spotify": "",
+    "spotify": "https://open.spotify.com/playlist/0Ml8h6TfEE3nSJb6mwS9id",
     "etikett": "",
     "youtube": "https://music.youtube.com/playlist?list=PLeZAp1y_pqv8",
     "songs": [

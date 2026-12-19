@@ -8,30 +8,35 @@
       {
         "name": "Café con Amor",
         "yt": "PLJTIJtl7FYrk",
-        "raw": "01"
+        "raw": "01",
+        "spotify": "https://open.spotify.com/playlist/0bQgDxXDyFe5vvYhzGT731"
       },
       {
         "name": "Bajo las Estrellas",
         "yt": "PLFk54rhyqx9s",
         "raw": "01b",
-        "farbe": "#f08a6c"
+        "farbe": "#f08a6c",
+        "spotify": "https://open.spotify.com/playlist/3jeQU6j0eGfgpycbgfpq0B"
       }
     ],
-    "genre": "Spanisch"
+    "genre": "Spanisch",
+    "spotify": "https://open.spotify.com/playlist/0bQgDxXDyFe5vvYhzGT731"
   },
   {
     "nr": 6,
     "name": "Heartbeat House",
     "yt": "PLc--xPPeXnSM",
     "farbe": "#b5e86e",
-    "genre": "House / Electro"
+    "genre": "House / Electro",
+    "spotify": "https://open.spotify.com/playlist/72ByQ6fmufepUl1CQJJm5d"
   },
   {
     "nr": 8,
     "name": "Ashes & Smoke",
     "yt": "PLJRvFrfy-NYk",
     "farbe": "#e3242b",
-    "genre": "$uicideboy$ & Underground"
+    "genre": "$uicideboy$ & Underground",
+    "spotify": "https://open.spotify.com/playlist/2mTkNW1S4WnGcyNmLBRuLB"
   },
   {
     "nr": 3,
@@ -39,7 +44,8 @@
     "yt": "PLXwQ66x7o3lM",
     "farbe": "#b78be0",
     "genre": "RnB",
-    "etikett": "♥ on repeat"
+    "etikett": "♥ on repeat",
+    "spotify": "https://open.spotify.com/playlist/44FzYZ4pGPIcqgQOyxoYmz"
   },
   {
     "nr": 9,
@@ -47,34 +53,39 @@
     "yt": "PLDqWkIQFSsl4",
     "farbe": "#f26b1d",
     "raw": 10,
-    "genre": "Südstaaten & West Coast"
+    "genre": "Südstaaten & West Coast",
+    "spotify": "https://open.spotify.com/playlist/7nNFMz2X7WZzM3yAieqxqT"
   },
   {
     "nr": 5,
     "name": "Indie Daydreams",
     "yt": "PLPxueNebmzgs",
     "farbe": "#3550d8",
-    "genre": "Indie / Rock"
+    "genre": "Indie / Rock",
+    "spotify": "https://open.spotify.com/playlist/66esahT267bINqEwmCd8nT"
   },
   {
     "nr": 7,
     "name": "Natural Vibrations",
     "yt": "PLBPCPHqCmuYI",
     "farbe": "#6cc26a",
-    "genre": "Reggae"
+    "genre": "Reggae",
+    "spotify": "https://open.spotify.com/playlist/5si8NbVs3RGFlIntxJgTdr"
   },
   {
     "nr": 4,
     "name": "Euphoria at 3AM",
     "yt": "PLZaNYJLc3xDk",
     "farbe": "#7aa7ff",
-    "genre": "Vibey Rap"
+    "genre": "Vibey Rap",
+    "spotify": "https://open.spotify.com/playlist/3Xpo1jZ3AmIMx0Kh2VqN0H"
   },
   {
     "nr": 2,
     "name": "Soul Kitchen",
     "yt": "PLeZAp1y_pqv8",
     "farbe": "#e0607e",
-    "genre": "Soul / Disco / Funk"
+    "genre": "Soul / Disco / Funk",
+    "spotify": "https://open.spotify.com/playlist/0Ml8h6TfEE3nSJb6mwS9id"
   }
 ]
