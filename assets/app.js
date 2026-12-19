@@ -243,6 +243,8 @@ function loadYtApi() {
 }
 function markNow(i) {
   document.querySelectorAll(".tracks li").forEach((li, j) => li.classList.toggle("now", j === i));
+  const li = document.querySelectorAll(".tracks li")[i], t = document.getElementById("nowTitle");
+  if (t && li) t.textContent = "▶ " + li.querySelector(".title").textContent;
 }
 async function playFrom(list, index) {
   document.querySelector(".hero .vinyl")?.classList.add("playing");
@@ -254,7 +256,12 @@ async function playFrom(list, index) {
     ytPlayer.playVideoAt(index);
   } else {
     if (ytPlayer) { ytPlayer.destroy(); ytPlayer = null; }
-    box.innerHTML = '<div id="ytInner"></div>';
+    box.innerHTML = `
+      <div class="win">
+        <div class="win-title"><span>♪ now_playing.exe</span><span class="win-btns" aria-hidden="true"><i>_</i><i>□</i><i>x</i></span></div>
+        <div class="win-screen"><div id="ytInner"></div></div>
+        <div class="win-status"><span>${esc(document.querySelector(".hero h1")?.textContent || "")}</span><span id="nowTitle"></span></div>
+      </div>`;
     await loadYtApi();
     ytList = list;
     ytPlayer = new YT.Player("ytInner", {

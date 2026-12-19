@@ -326,3 +326,15 @@ h1 {
 .tracks li.now .no { visibility: hidden; position: relative; }
 .tracks li.now .no::after { content: "♪"; visibility: visible; position: absolute; left: 0; color: var(--accent); animation: blink 1s steps(1) infinite; }
 .tracks li:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+
+/* Player im Pixel-Fenster */
+.win { border: 4px solid var(--accent); background: var(--bg-2); border-radius: 6px; box-shadow: 8px 8px 0 var(--shadow); }
+.win-title { display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  background: var(--accent); color: var(--bg); font: 17px var(--pixel); padding: 6px 10px; }
+.win-btns { display: flex; gap: 6px; }
+.win-btns i { width: 18px; height: 18px; border: 2px solid var(--bg); display: grid; place-items: center; font-style: normal; font-size: 12px; line-height: 1; }
+.win-screen { margin: 10px; border: 3px solid var(--line); background: #000; }
+.player .win iframe { display: block; border: 0; border-radius: 0; box-shadow: none; }
+.win-status { display: flex; justify-content: space-between; gap: 16px; font: 14px var(--pixel); color: var(--muted); padding: 0 12px 10px; }
+.win-status span:last-child { color: var(--accent); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 600px) { .win-screen { margin: 6px; } .win-title { font-size: 14px; } .win-status { font-size: 12px; } }
