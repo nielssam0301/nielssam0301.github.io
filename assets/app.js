@@ -158,6 +158,7 @@ function renderPlaylist(root) {
 }
 
 function renderSide(root, p, sides, idx, flip) {
+  if (ytPlayer) { ytPlayer.destroy(); ytPlayer = null; ytList = null; }
   const s = sides[idx];
   document.title = `${s.name} · Vinyl`;
   document.documentElement.style.setProperty("--accent", s.farbe || p.farbe);
@@ -213,19 +214,59 @@ function renderSide(root, p, sides, idx, flip) {
   });
 
   const playBtn = document.getElementById("playBtn");
-  if (playBtn) {
-    playBtn.addEventListener("click", () => {
-      document.querySelector(".hero .vinyl").classList.add("playing");
-      document.getElementById("player").innerHTML =
-        `<iframe class="yt" src="https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(ytId)}&autoplay=1"
-          allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
-      document.getElementById("player").scrollIntoView({ behavior: "smooth", block: "center" });
-      playBtn.remove();
+  if (ytId) {
+    playBtn.addEventListener("click", () => playFrom(ytId, 0));
+    // Einzelne Songs anklicken: startet die Playlist genau bei diesem Song
+    root.querySelectorAll(".tracks li").forEach((li, i) => {
+      li.tabIndex = 0;
+      li.title = "Diesen Song abspielen";
+      li.addEventListener("click", () => playFrom(ytId, i));
+      li.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); playFrom(ytId, i); } });
     });
+    root.querySelector(".tracks")?.classList.add("playable");
   } else if (spId) {
     document.getElementById("player").innerHTML =
       `<iframe class="sp" src="https://open.spotify.com/embed/playlist/${spId}" allow="encrypted-media"></iframe>`;
   }
+}
+
+// ---- YouTube-Player (IFrame API), damit man einzelne Songs starten kann ----
+let ytPlayer = null, ytList = null, ytApi = null, ytTimer = null;
+function loadYtApi() {
+  if (!ytApi) ytApi = new Promise(res => {
+    window.onYouTubeIframeAPIReady = res;
+    const sc = document.createElement("script");
+    sc.src = "https://www.youtube.com/iframe_api";
+    document.head.appendChild(sc);
+  });
+  return ytApi;
+}
+function markNow(i) {
+  document.querySelectorAll(".tracks li").forEach((li, j) => li.classList.toggle("now", j === i));
+}
+async function playFrom(list, index) {
+  document.querySelector(".hero .vinyl")?.classList.add("playing");
+  document.getElementById("playBtn")?.remove();
+  document.querySelector(".btn-break")?.remove();
+  const box = document.getElementById("player");
+  markNow(index);
+  if (ytPlayer && ytList === list) {
+    ytPlayer.playVideoAt(index);
+  } else {
+    if (ytPlayer) { ytPlayer.destroy(); ytPlayer = null; }
+    box.innerHTML = '<div id="ytInner"></div>';
+    await loadYtApi();
+    ytList = list;
+    ytPlayer = new YT.Player("ytInner", {
+      host: "https://www.youtube-nocookie.com",
+      playerVars: { listType: "playlist", list, index, autoplay: 1, playsinline: 1, rel: 0 },
+      events: {
+        onReady: e => { e.target.getIframe().classList.add("yt"); e.target.playVideoAt(index); },
+        onStateChange: () => { const n = ytPlayer.getPlaylistIndex?.(); if (n >= 0) markNow(n); }
+      }
+    });
+  }
+  box.scrollIntoView({ behavior: "smooth", block: "center" });
 }
 
 // ---- Plattenkiste unten auf jeder Playlist-Seite: schnell weiterstöbern ----
